@@ -10,7 +10,7 @@ For each add-on version entry, minor versions (such as 18.06.1) are included und
 
 ## Version 27.01
 
-* NVDA 2026.3.2 or later is required.
+* NVDA 2026.3.3 or later is required.
 
 ## Version 26.11
 
