@@ -7,8 +7,8 @@
 # particularly Place Markers by Noelia Martinez (thanks add-on authors).
 
 import addonHandler
-import winVersion
 import gui
+import winVersion
 
 addonHandler.initTranslation()
 
