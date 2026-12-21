@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-12-14 11:11+0000\n"
-"PO-Revision-Date: 2026-12-14 11:12\n"
+"PO-Revision-Date: 2026-12-14 18:24\n"
 "Last-Translator: \n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -47,5 +47,5 @@ msgstr "Verbesserte Unterstützung für verschiedene Apps und Steuerelemente in 
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
 msgid "* NVDA 2026.3.3 or later is required."
-msgstr ""
+msgstr "* NVDA 2026.3.3 oder höher ist erforderlich."
 
