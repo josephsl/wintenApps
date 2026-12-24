@@ -2,9 +2,9 @@
 
 Author: Joseph Lee
 
-Revision: October 2026
+Revision: January 2027
 
-IMPORTANT: Windows App Essentials add-on is in deep maintenance mode since October 14, 2025 (previously end of life in October 2025, revivied in 2026 and entered deep maintenance mode). No changes except to improve NVDA's support and compatibility with Windows features and releases.
+IMPORTANT: Windows App Essentials add-on is in deep maintenance mode since October 14, 2025 (previously end of life in October 2025, revived in 2026 and entered deep maintenance mode). No changes except to improve NVDA's support and compatibility with Windows features and releases.
 
 Note: originally called Windows 10 App Essentials, the add-on was renamed to Windows App Essentials in 2021 with the introduction of Windows 11. Parts of this document will refer to the original add-on name or Windows 10.
 
@@ -32,7 +32,7 @@ Disclaimer: Despite the article text and knowledge that's contained within, I (J
 
 Note: some of the features described may change as Windows and NVDA development progresses. As of October 2025 revision, features from NVDA 2025.2 and recent Windows Insider Preview builds are documented for reference purposes. Also, when refering to Windows releases (in particularly, Windows 10 feature updates), release Id (YYMM/YYHn) is used instead of using marketing label unless specified (for example, 1709 instead of Fall Creators Update, or 20H2 instead of 2009). To account for Windows 11, releases will be denoted as "Windows release YYMM/YYHn" e.g. Windows 10 21H1 for Windows 10 May 2021 Update or Windows 11 24H2 for Windows 11 2024 Update.
 
-Copyright: Microsoft Windows, Windows API, UI Automation, Microsoft Edge, Universal Windows Platform (UWP) and related technologies are copyright Microsoft Corporation. NVDA is copyright NV Access. Windows App Essentials add-on is copyright 2015-2025 Joseph Lee and contributors, released under GPL 2.
+Copyright: Microsoft Windows, Windows API, UI Automation, Microsoft Edge, Universal Windows Platform (UWP) and related technologies are copyright Microsoft Corporation. NVDA is copyright NV Access. Windows App Essentials add-on is copyright 2015-2027 Joseph Lee and contributors, released under GPL 2.
 
 ## Windows releases and Windows App Essentials
 
