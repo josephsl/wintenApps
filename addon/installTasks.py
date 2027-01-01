@@ -12,7 +12,6 @@ import winVersion
 
 addonHandler.initTranslation()
 
-
 def onInstall() -> None:
 	# Windows App Essentials requires supported Windows releases on or above the minimum version.
 	# For general availability channel (feature updates), support duration is tied to consumer-level support
